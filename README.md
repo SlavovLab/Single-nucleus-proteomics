@@ -1,8 +1,14 @@
 
 
 
-## Article:  [Single-nucleus proteomics identifies regulators of protein transport (Derks et al, 2024)](https://www.biorxiv.org/content/10.1101/2024.06.17.599449v1)
+## Article:  [Single-nucleus proteomics identifies regulators of protein transport](https://www.biorxiv.org/content/10.1101/2024.06.17.599449v1)
 &nbsp;
+
+* **Preprint**:  Derks J, Jonson T, Leduc A, Rafiee M-R, Khan S, Khoury L, Slavov N, [Single-nucleus proteomics identifies regulators of protein transport](https://www.biorxiv.org/content/10.1101/2024.06.17.599449v2), *bioRxiv*, 2024
+* **Peer reviewed article:** Derks J, Jonson T, Leduc A, Rafiee M-R, Khan S, Khoury L, Slavov N, [Single-nucleus proteomics reveals proteins regulating LPS-induced nucleocytoplasmic transport in macrophages](https://link.springer.com/article/10.1186/s13059-026-04367-6), *Genome Biology*, doi: [10.1186/s13059-026-04367-6](https://doi.org/10.1186/s13059-026-04367-6)
+* **Data Website:** [scp.slavovlab.net/Derks_et_al_2024](https://scp.slavovlab.net/Derks_et_al_2024)
+
+---- 
 
 <h2 style="letter-spacing: 2px; font-size: 26px;" id="RAW-data" >Demonstrated aim:</h2>
 
